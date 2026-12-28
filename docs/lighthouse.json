@@ -1,0 +1,302 @@
+[
+  {
+    "run": "baseline-mobile.json",
+    "version": "13.9.1",
+    "formFactor": "mobile",
+    "url": "http://127.0.0.1:4173/monolith/",
+    "scores": {
+      "performance": 87,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 777.0737,
+      "largest-contentful-paint": 3908.1474,
+      "total-blocking-time": 109.99999999999989,
+      "cumulative-layout-shift": 0.0009638713383137852,
+      "speed-index": 859.1759394056854,
+      "total-byte-weight": 985448
+    }
+  },
+  {
+    "run": "baseline-desktop.json",
+    "version": "13.9.1",
+    "formFactor": "desktop",
+    "url": "http://127.0.0.1:4173/monolith/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 233.29925,
+      "largest-contentful-paint": 758.5985000000001,
+      "total-blocking-time": 14.000000000000028,
+      "cumulative-layout-shift": 0.0006991394109622117,
+      "speed-index": 573.0307141086646,
+      "total-byte-weight": 985448
+    }
+  },
+  {
+    "run": "retest-mobile.json",
+    "version": "13.9.1",
+    "formFactor": "mobile",
+    "url": "http://127.0.0.1:4173/monolith/",
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 755.5974000000001,
+      "largest-contentful-paint": 2480.5974,
+      "total-blocking-time": 6.2012999999999465,
+      "cumulative-layout-shift": 0.0009638713383137852,
+      "speed-index": 755.5974000000001,
+      "total-byte-weight": 783211
+    }
+  },
+  {
+    "run": "retest-desktop.json",
+    "version": "13.9.1",
+    "formFactor": "desktop",
+    "url": "http://127.0.0.1:4173/monolith/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 205.3279,
+      "largest-contentful-paint": 725.3279,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0.0006898749038600149,
+      "speed-index": 259.4609839686618,
+      "total-byte-weight": 896664
+    }
+  },
+  {
+    "run": "portfolio-initial.json",
+    "version": "13.9.1",
+    "formFactor": "mobile",
+    "url": "http://127.0.0.1:4173/monolith/portfolio/",
+    "scores": {
+      "performance": 90,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 753.5487,
+      "largest-contentful-paint": 3603.5487,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0.05638376284835091,
+      "speed-index": 753.5487,
+      "total-byte-weight": 1236606
+    }
+  },
+  {
+    "run": "final/coast-desktop.json",
+    "version": "13.9.1",
+    "formFactor": "desktop",
+    "url": "http://127.0.0.1:4173/monolith/projects/coast/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 204.05509999999998,
+      "largest-contentful-paint": 484.05510000000004,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 225.0919133333171,
+      "total-byte-weight": 386296
+    }
+  },
+  {
+    "run": "final/coast-mobile.json",
+    "version": "13.9.1",
+    "formFactor": "mobile",
+    "url": "http://127.0.0.1:4173/monolith/projects/coast/",
+    "scores": {
+      "performance": 98,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 753.8133,
+      "largest-contentful-paint": 2403.8133000000003,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0.0005466360176287536,
+      "speed-index": 753.8133,
+      "total-byte-weight": 386296
+    }
+  },
+  {
+    "run": "final/contacts-desktop.json",
+    "version": "13.9.1",
+    "formFactor": "desktop",
+    "url": "http://127.0.0.1:4173/monolith/contacts/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 276.5381,
+      "largest-contentful-paint": 276.5381,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0.001446339338556902,
+      "speed-index": 276.5381,
+      "total-byte-weight": 145511
+    }
+  },
+  {
+    "run": "final/contacts-mobile.json",
+    "version": "13.9.1",
+    "formFactor": "mobile",
+    "url": "http://127.0.0.1:4173/monolith/contacts/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 756.5327,
+      "largest-contentful-paint": 756.5327,
+      "total-blocking-time": 15.5,
+      "cumulative-layout-shift": 0.0008825643192111814,
+      "speed-index": 756.5327,
+      "total-byte-weight": 145511
+    }
+  },
+  {
+    "run": "final/home-desktop.json",
+    "version": "13.9.1",
+    "formFactor": "desktop",
+    "url": "http://127.0.0.1:4173/monolith/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 204.4586,
+      "largest-contentful-paint": 744.4586,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0.0006898749038600149,
+      "speed-index": 223.6511074832263,
+      "total-byte-weight": 896865
+    }
+  },
+  {
+    "run": "final/home-mobile.json",
+    "version": "13.9.1",
+    "formFactor": "mobile",
+    "url": "http://127.0.0.1:4173/monolith/",
+    "scores": {
+      "performance": 97,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 753.5606,
+      "largest-contentful-paint": 2553.5606000000002,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 753.5606,
+      "total-byte-weight": 783412
+    }
+  },
+  {
+    "run": "final/portfolio-desktop.json",
+    "version": "13.9.1",
+    "formFactor": "desktop",
+    "url": "http://127.0.0.1:4173/monolith/portfolio/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 203.8376,
+      "largest-contentful-paint": 463.83759999999995,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 265.6071005833393,
+      "total-byte-weight": 1171647
+    }
+  },
+  {
+    "run": "final/portfolio-mobile.json",
+    "version": "13.9.1",
+    "formFactor": "mobile",
+    "url": "http://127.0.0.1:4173/monolith/portfolio/",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 754.9255,
+      "largest-contentful-paint": 2254.9255,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0,
+      "speed-index": 754.9255,
+      "total-byte-weight": 1171647
+    }
+  },
+  {
+    "run": "final/studio-desktop.json",
+    "version": "13.9.1",
+    "formFactor": "desktop",
+    "url": "http://127.0.0.1:4173/monolith/studio/",
+    "scores": {
+      "performance": 100,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 203.07139999999998,
+      "largest-contentful-paint": 443.0713999999999,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0.002598952191678284,
+      "speed-index": 213.9971453544754,
+      "total-byte-weight": 280699
+    }
+  },
+  {
+    "run": "final/studio-mobile.json",
+    "version": "13.9.1",
+    "formFactor": "mobile",
+    "url": "http://127.0.0.1:4173/monolith/studio/",
+    "scores": {
+      "performance": 99,
+      "accessibility": 100,
+      "best-practices": 100,
+      "seo": 100
+    },
+    "values": {
+      "first-contentful-paint": 754.9344000000001,
+      "largest-contentful-paint": 2029.9344,
+      "total-blocking-time": 0,
+      "cumulative-layout-shift": 0.0008825643192111814,
+      "speed-index": 754.9344000000001,
+      "total-byte-weight": 280699
+    }
+  }
+]

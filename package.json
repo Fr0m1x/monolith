@@ -1,0 +1,19 @@
+{
+  "name": "monolith",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22"
+  },
+  "scripts": {
+    "build": "node build.mjs",
+    "start": "npm run build && python3 -m http.server 4173 --bind 127.0.0.1 --directory _site",
+    "test": "node tests/browser.mjs",
+    "screenshots": "node tests/browser.mjs --capture"
+  },
+  "devDependencies": {
+    "axe-core": "^4.14.1",
+    "playwright": "^1.66.1",
+    "sharp": "^0.35.6"
+  }
+}
