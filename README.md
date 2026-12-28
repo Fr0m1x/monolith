@@ -1,2 +1,2 @@
-# monolith
-MONOLITH — fictional architecture studio / editorial portfolio
+# MONOLITH
+MONOLITH — fictional architecture studio / editorial portfolio.
